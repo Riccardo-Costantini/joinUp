@@ -1,2 +1,3 @@
-# bella bootey!
-### Devo aspettare 20 minuti che si scarichi il .zip
+# JoinUp
+## Cos'è JoinUp?
+JoinUp è la realtà dove puoi organizzare e partecipare ad attività nella tua città!
